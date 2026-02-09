@@ -89,7 +89,7 @@ Users connect their wallet (Freighter / others via Wallets Kit), view their XLM 
 *Main page showing real-time XLM balance after connecting and funding*
 
 ### 3. Transaction Result Shown to User
-![Transaction success message](app/screenshots/3-successful-tx.png)
+![Transaction success message](app/screenshots/3-sucessful-tx.png)
 
 *Success feedback with clickable link to Stellar Expert explorer*
 
