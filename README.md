@@ -1,36 +1,99 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# Stellar Tip Jar
 
-## Getting Started
+A simple, beginner-friendly **Stellar testnet tipping dApp** built for the Stellar Hackathon (White Belt – Level 1).  
+Users connect their wallet (Freighter / others via Wallets Kit), view their XLM balance, enter a recipient address and amount (with optional memo), generate a scannable QR code, and send tips on testnet.
 
-First, run the development server:
+---
 
+## ✨ Features
+- 🔗 Connect / disconnect Stellar wallet (Freighter, xBull, etc.)
+- 💰 Display connected wallet balance (auto-refreshes)
+- 💸 Send XLM payments with optional memo
+- 📱 Dynamic QR code (SEP-0007 format – pre-fills amount in compatible wallets)
+- ⚡ Preset amount buttons (+1, +5, +10, +25 XLM)
+- 🚰 One-click testnet faucet request (Friendbot integration)
+- 🔗 Shareable personal tip link (`/?address=...`)
+- ✅ Transaction success feedback with clickable Stellar Expert link
+
+---
+
+## 🛠️ Tech Stack
+- **Next.js 14** (App Router)
+- **TypeScript**
+- **Tailwind CSS**
+- **@creit.tech/stellar-wallets-kit**
+- **@stellar/stellar-sdk**
+- **lucide-react** (icons)
+- **qrcode.react**
+
+---
+
+## ✅ Requirements Met (Level 1 – White Belt)
+- ✓ Freighter / wallet connect & disconnect
+- ✓ Fetch & display XLM balance
+- ✓ Send XLM transaction on testnet
+- ✓ Transaction feedback (success/failure + hash/explorer link)
+- ✓ Public GitHub repo + README with screenshots
+
+---
+
+## 🚀 Setup Instructions
+
+1. **Clone the repository**
 ```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
+   git clone https://github.com/youthisguy/stellar-tip-jar.git
+   cd stellar-tip-jar
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+2. **Install dependencies**
+```bash
+   npm install
+```
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+3. **Run the development server**
+```bash
+   npm run dev
+```
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+4. **Open http://localhost:3000 in your browser**
 
-## Learn More
+5. **Prepare your wallet**
+   - Install [Freighter](https://www.freighter.app/) (or another supported wallet like xBull)
+   - Switch to **Testnet** in wallet settings
+   - Fund your account if needed:
+     - Use the **"Faucet"** button in the app sidebar (recommended), or
+     - Manually via Friendbot:
+```
+       https://friendbot.stellar.org?addr=YOUR_PUBLIC_KEY_HERE
+```
 
-To learn more about Next.js, take a look at the following resources:
+6. **Test the app**
+   - Connect wallet via the sidebar button
+   - Enter recipient address (or use `/?address=GB...` in the URL)
+   - Add amount + optional memo
+   - Click "Send Tip" and confirm in your wallet
+   - Check success message + explorer link
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+---
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+## 📸 Screenshots
 
-## Deploy on Vercel
+### 1. Wallet Connected State
+![Wallet connected state](app/screenshots/1-wallet-connected.png)
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+** shows connected address, faucet button, copy icon and disconnect button*
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+### 2. Balance Displayed
+![Balance displayed](app/screenshots/2-balance-displayed.png)
+
+*Main page showing real-time XLM balance after connecting and funding*
+
+### 3. Successful Testnet Transaction (Form Filled)
+![Successful transaction form](app/screenshots/4-tx-result.png)
+
+*Filled recipient, amount, memo and ready to send*
+
+### 4. Transaction Result Shown to User
+![Transaction success message](app/screenshots/3-sucessful-tx.png)
+
+*Success feedback with clickable link to Stellar Expert explorer*
