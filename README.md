@@ -81,19 +81,19 @@ Users connect their wallet (Freighter / others via Wallets Kit), view their XLM 
 ### 1. Wallet Connected State
 ![Wallet connected state](app/screenshots/1-wallet-connected.png)
 
-** shows connected address, faucet button, copy icon and disconnect button*
+*Shows connected address, faucet button, copy icon and disconnect button*
 
 ### 2. Balance Displayed
 ![Balance displayed](app/screenshots/2-balance-displayed.png)
 
 *Main page showing real-time XLM balance after connecting and funding*
 
-### 3. Successful Testnet Transaction (Form Filled)
-![Successful transaction form](app/screenshots/4-tx-result.png)
-
-*Filled recipient, amount, memo and ready to send*
-
-### 4. Transaction Result Shown to User
-![Transaction success message](app/screenshots/3-sucessful-tx.png)
+### 3. Transaction Result Shown to User
+![Transaction success message](app/screenshots/3-successful-tx.png)
 
 *Success feedback with clickable link to Stellar Expert explorer*
+
+### 4. Successful Testnet Transaction 
+![Successful transaction](app/screenshots/4-tx-result.png)
+
+*Successful transaction confirmed on Stellar Expert*
